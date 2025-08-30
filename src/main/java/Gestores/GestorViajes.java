@@ -46,6 +46,7 @@ public class GestorViajes {
      */
     public void eliminarViaje(Viaje v){
         viajes.remove(v);
+        System.out.println("Viaje eliminado");
     }
     
     /**

@@ -36,7 +36,7 @@ public class Listar {
         for(Chofer c : choferes){
             ArrayList<CategoriaClase> categorias = new ArrayList<>();
             System.out.println("DNI: " + c.getDni() + " - Nombre completo: " + c.getApellido() + ", " + c.getNombre());
-            System.out.println("Categorias:");
+            System.out.println("Categoriaaaaas:");
             for(ChoferCategoria categoria : c.getCategorias()){
                 categoriass="";
                 LocalDate fecha= LocalDate.parse(categoria.getFechaVencimiento());
